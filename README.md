@@ -1,3 +1,11 @@
+# TEXUS '26
+
+The official site for SRM Ramapuram's two-day campus fest: event listings, registration and sponsor tiers. Built with Next.js, Supabase and Tailwind.
+
+[Live site](https://texus26-one.vercel.app)
+
+Made by [Vikas Pritam (coldpacket)](https://www.vikaspritam.dev), with [vinoth12345678910](https://github.com/vinoth12345678910) and [Nithesh8678](https://github.com/Nithesh8678).
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
